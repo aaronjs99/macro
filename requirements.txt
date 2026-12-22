@@ -57,3 +57,6 @@ scipy==1.16.0
     # via macro (pyproject.toml)
 six==1.17.0
     # via python-dateutil
+
+# Install the package itself in editable mode
+-e .
